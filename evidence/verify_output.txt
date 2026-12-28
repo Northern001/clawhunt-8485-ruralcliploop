@@ -1,0 +1,1 @@
+SUMMARY: ALL PASS | mode=RuralClinicLoop traces=46 accepted=12 rejected=34 checks=50/50

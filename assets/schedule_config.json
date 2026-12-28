@@ -1,0 +1,49 @@
+{
+ "mode": "RuralClinicLoop",
+ "resupplyDays": [
+  7,
+  14
+ ],
+ "stops": [
+  {
+   "id": "A",
+   "visitDays": [
+    1,
+    2,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "B",
+   "visitDays": [
+    3,
+    4,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "C",
+   "visitDays": [
+    5,
+    6,
+    12,
+    13
+   ]
+  },
+  {
+   "id": "D",
+   "visitDays": [
+    7,
+    14
+   ]
+  }
+ ],
+ "stock": {
+  "A": 4,
+  "B": 4,
+  "C": 4,
+  "D": 3
+ }
+}

@@ -1,0 +1,5 @@
+slot_id,window,capacity,constraint
+A,"1,2,8,9",4,sterile kits
+B,"3,4,10,11",4,sterile kits
+C,"5,6,12,13",4,sterile kits
+D,"7,14",3,sterile kits
